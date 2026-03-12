@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>З Днем Народження, Тато!</title>
+
+  <style>
+
+    body{
+      margin:0;
+      font-family:Arial;
+      background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+      color:white;
+      text-align:center;
+    }
+
+    header{
+      padding:60px;
+      font-size:45px;
+      font-weight:bold;
+      animation:fadeIn 2s;
+    }
+
+    .section{
+      max-width:800px;
+      margin:auto;
+      margin-top:30px;
+      background:rgba(0,0,0,0.4);
+      padding:30px;
+      border-radius:20px;
+      animation:fadeIn 2s;
+    }
+
+    h2{
+      margin-top:0;
+    }
+
+    button{
+      margin-top:20px;
+      padding:15px 30px;
+      font-size:20px;
+      border:none;
+      border-radius:12px;
+      cursor:pointer;
+      background:#ffd700;
+      transition:0.3s;
+    }
+
+    button:hover{
+      transform:scale(1.1);
+      background:#ffea00;
+    }
+
+    #secret{
+      display:none;
+      font-size:22px;
+      margin-top:20px;
+    }
+
+    footer{
+      margin-top:40px;
+      padding:20px;
+      font-size:14px;
+      opacity:0.8;
+    }
+
+    @keyframes fadeIn{
+      from{opacity:0;transform:translateY(20px);}
+      to{opacity:1;transform:translateY(0);}
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  🎉 З Днем Народження, Тато! 🎉
+</header>
+
+<div class="section">
+  <h2>Про мого тата</h2>
+
+  <p>
+    Мій тато — дуже сильна, добра і працьовита людина.
+    Він завжди допомагає нашій сім’ї та підтримує мене.
+  </p>
+
+  <p>
+    Саме тато навчив мене бути сильним,
+    не здаватися та йти до своїх цілей.
+  </p>
+
+</div>
+
+<div class="section">
+
+  <h2>Дякую тобі</h2>
+
+  <p>
+    Дякую за все, що ти робиш для мене.
+    Я дуже ціную твою підтримку і все, чому ти мене навчив.
+  </p>
+
+  <button onclick="showSecret()">Натисни на секретну кнопку</button>
+
+  <p id="secret">
+    Тато, я дуже тебе люблю ❤️
+    Дякую, що ти є!
+  </p>
+
+</div>
+
+<footer>
+  Зроблено твоїм сином ❤️
+</footer>
+
+<script>
+
+  function showSecret(){
+    document.getElementById("secret").style.display="block";
+  }
+
+</script>
+
+</body>
+</html>
+<img src="tato.jpg.jpg" width="300">
